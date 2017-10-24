@@ -1,5 +1,5 @@
 == Tools required ==
-* GNU toolchain (g++, [[flex/bison]] required)
+* GNU toolchain (g++, [[flex/bison]] required) -- use [http://www.mingw.org MinGW] for Windows
 * make
 * git
 
