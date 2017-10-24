@@ -1,0 +1,24 @@
+== skelex: lexical skeleton ==
+
+* '''src.src''' test script
+* '''log.log''' processing log
+
+=== core ===
+
+* '''ypp.ypp''' syntax [[parser]]
+* '''lpp.lpp''' [[lexer]]
+* '''hpp.hpp''' headers
+* '''cpp.cpp''' C++ [[Dynamic Language Runtime|DLR]] core
+* '''Makefile''' build script
+
+=== vim files ===
+
+* '''rc.rc''' (g)vim helper for Linux
+* '''bat.bat''' (g)vim helper for Windows
+* '''ftdetect.vim''' file extensions bindings
+* '''syntax.vim''' syntax coloring
+
+=== documentation ===
+
+* '''README.md'''
+* [https://github.com/ponyatov/I/wiki/ wiki]/
