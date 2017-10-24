@@ -1,0 +1,12 @@
+== Tools required ==
+* GNU toolchain (g++, [[flex/bison]] required)
+* make
+* git
+
+== Clone from [https://github.com/ponyatov/I/ GitHub] and build ==
+
+<source>
+$ git clone -o gh https://github.com/ponyatov/I/
+$ cd I
+$ [mingw32-]make
+</source>
