@@ -18,8 +18,8 @@ primitive = {
 </source>
 
 == Composite types ==
-=== Vectors ==
+=== Vectors ===
 <source>
 [ vec tor ]
-{ dic:tionary }
+{ dic=tionary }
 </source>
