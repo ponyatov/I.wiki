@@ -1,0 +1,1 @@
+The main goal was [[transformational programming]], so this interpreter uses direct [[Abstract Syntax Tree|AST]] interpretation.
