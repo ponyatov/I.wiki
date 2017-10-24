@@ -6,7 +6,7 @@
 == Clone from [https://github.com/ponyatov/I/ GitHub] and build ==
 
 <source>
-$ git clone -o gh https://github.com/ponyatov/I/
-$ cd I
-$ [mingw32-]make
+~$ git clone -o gh https://github.com/ponyatov/I/
+~$ cd I
+~/I$ [mingw32-]make
 </source>
