@@ -1,1 +1,1 @@
-The main goal was [[transformational programming]], so this interpreter uses direct [[AST|Abstract Syntax Tree]] interpretation.
+The main goal was [https://en.wikipedia.org/wiki/Program_transformation transformational programming], so this interpreter uses direct [[AST|Abstract Syntax Tree]] interpretation.
