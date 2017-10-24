@@ -27,3 +27,18 @@ primitive = {
 <source>
 { python=dictionary }
 </source>
+
+== Expressions ==
+
+=== = assign operator ===
+
+<source>
+var = value # assign
+</source>
+
+=== @ apply operator ===
+
+<source>
+function @ arguments # apply
+</source>
+
