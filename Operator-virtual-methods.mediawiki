@@ -1,0 +1,16 @@
+All operators will be evaluated via calls to virtual operator methods:
+
+<source>
+class Sym {
+	virtual Sym* eq(Sym*op,Sym*B,Sym*E);	// A = B in E context
+	virtual Sym* at(Sym*op,Sym*B);		// A @ B
+	virtual Sym* pfxadd(Sym*op);		// +A
+	virtual Sym* pfxsub(Sym*op);		// -A
+	virtual Sym* add(Sym*op,Sym*B);		// A + B
+	virtual Sym* mul(Sym*op,Sym*B);		// A * B
+</source>
+
+'''Some operators unsupported in base [[Sym]] class''', so we require fallback parameter -- Sym* op.
+This parameter must be filled in [[eval()]] function with parent operator AST node, so '''if operation not supported''', we can return unmodified operator AST with ''partially computed leafs''
+
+'''eq() method will be called for = operator''', it also ''require pointer to outer environment'' was passed to [[eval()]] on evaluation start
