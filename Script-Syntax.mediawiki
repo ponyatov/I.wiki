@@ -23,10 +23,17 @@ primitive = {
 <source>
 [ vec tor ]
 </source>
-=== Map ===
+=== Dict===
 <source>
 { python=dictionary }
 </source>
+=== Function ===
+
+Functions can be defined only as lambdas
+
+=== Lambda ===
+
+Lambda can be defined as dict with optional '''VAR:''' parameters
 
 == Expressions ==
 
