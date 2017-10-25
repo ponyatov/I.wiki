@@ -1,7 +1,7 @@
 = Interpreter =
 
 This script language interpreter was designed for research in dynamic programming systems and [[transformational programming]]. My dream was about making some mix of 
-* SmallTalk dynamics and live system, 
+* SmallTalk dynamics and live object system, 
 * Pythonic syntax, 
 * rich [[datatype and generic algorithms library]],
 * parallel processing and beowulf/grid HPC support and
