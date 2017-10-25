@@ -5,6 +5,6 @@
 == [[Script Syntax]] ==
 === [[Abstract Syntax Tree]] ===
 === [[AST interpreter]] ===
-==== [[REPL: Read Eval Print Loop|REPL]] ====
+==== [[REPL|REPL: Read Eval Print Loop]] ====
 == [[Dynamic Language Runtime]] ==
 === [[Memory Manager]] ===
