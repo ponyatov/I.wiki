@@ -7,4 +7,5 @@
 === [[AST interpreter]] ===
 ==== [[REPL|REPL: Read Eval Print Loop]] ====
 == [[Dynamic Language Runtime]] ==
+=== [[Sym base virtual class]] ===
 === [[Memory Manager]] ===
