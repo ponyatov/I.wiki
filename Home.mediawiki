@@ -5,7 +5,7 @@ This script language interpreter was designed for research in dynamic programmin
 * Pythonic syntax, 
 * rich [[datatype and generic algorithms library]],
 * parallel processing and beowulf/grid HPC support and
-* compiler design framework for statical code compilation (LLVM binding) for embedded platforms (x86, AVR8/Arduino and Cortex-M MCUs)
+* translator design framework for statical code compilation (LLVM binding or high-level code generation) for embedded platforms (x86, AVR8/Arduino and Cortex-M MCUs)
 
 == [[Build]] ==
 == [[File structure]] ==
