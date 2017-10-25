@@ -1,0 +1,12 @@
+Read Eval Print Loop or REPL is script execution and interactive console process
+
+; Read
+and [[syntax parser|parse]] source line from the input stream into [[AST]]
+; Eval
+evaluate [[AST]] (we don't use bytecode compilation)
+; Print
+results
+; [[Garbage Collection]]
+process object pool removing unused objects (created by [[syntax parser]], and intermediate evaluation data)
+; Loop
+again
