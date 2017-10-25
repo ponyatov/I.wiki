@@ -1,4 +1,4 @@
-The main goal of this script language design was [https://en.wikipedia.org/wiki/Program_transformation transformational programming], so this interpreter uses '''direct [[Abstract Syntax Tree|AST]] interpretation'''.
+The main goal of this script language design was [[transformational programming]], so this interpreter uses '''direct [[Abstract Syntax Tree|AST]] interpretation'''.
 
 * It is not fast, and 
 * not portable as bytecode, 
