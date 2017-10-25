@@ -1,1 +1,10 @@
-The main goal was [https://en.wikipedia.org/wiki/Program_transformation transformational programming], so this interpreter uses direct [[Abstract Syntax Tree|AST]] interpretation.
+The main goal of this script language design was [https://en.wikipedia.org/wiki/Program_transformation transformational programming], so this interpreter uses '''direct [[Abstract Syntax Tree|AST]] interpretation'''.
+
+* It is not fast, and 
+* not portable as bytecode, 
+
+but AST gives as an ability to 
+
+* manipulate with system elements in human-friendly source code syntax ''in runtime'', as you can do in SmallTalk interactive systems: ''debug, edit and recompile'' parts of '''running system'''
+* construct and transform program parts in runtime very close to its source code representation
+* store lot of tracing information, and do some runtime optimization and profiling
