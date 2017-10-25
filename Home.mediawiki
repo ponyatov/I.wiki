@@ -3,7 +3,7 @@
 == [[Build]] ==
 == [[File structure]] ==
 == [[Script Syntax]] ==
-=== [[Abstract Syntax Tree]] ===
+=== [[AST|Abstract Syntax Tree]] ===
 === [[AST interpreter]] ===
 ==== [[REPL|REPL: Read Eval Print Loop]] ====
 == [[Dynamic Language Runtime]] ==
