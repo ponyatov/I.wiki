@@ -1,1 +1,2 @@
 == [[Sym base virtual class]] ==
+=== [[Operator virtual methods]] ===
