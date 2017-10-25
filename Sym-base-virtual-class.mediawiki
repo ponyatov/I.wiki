@@ -1,3 +1,20 @@
+DLR was written in C++ so all data elements must be statically typed. On the other hand out script language is type-agnostic by design, like Python, so 
+* we need to inherit all data types from one base ''virtual'' class, and 
+* use virtual methods to use [[runtime polymorphism]]
+
 <source>
 struct Sym { ... } ;
 </source>
+
+=== Universal data type ===
+
+we'll use some universal data type, can be [[primitive type]], data [[container]] and [[object]]
+
+'''any data can be represented in string form''' so we use two primary elements: '''T'''ype name, and it's '''V'''alue in form of <T:V>:
+
+<source>
+	string tag,val;			// <T:V> pair
+</source>
+
+
+=== [[Operator virtual methods]] ===
