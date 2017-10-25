@@ -1,2 +1,9 @@
+DLR is tiny portable program (written in C++ for this version) implements:
+
+* [[syntax parser]] using [[flex/bison]]
+* [[AST interpreter]] (we'll not use bytecode compiler)
+* [[object pool]] and object system looks like Python and SmallTalk
+* automatic memory with [[garbage collector]]
+
 == [[Sym base virtual class]] ==
 === [[Operator virtual methods]] ===
